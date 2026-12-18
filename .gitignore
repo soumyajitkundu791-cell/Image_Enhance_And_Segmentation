@@ -1,0 +1,52 @@
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyd
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# IDE and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Python environments and logs
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.log
+
+# Model checkpoints and weights
+checkpoints/
+*.pth
+*.pt
+*.ckpt
+*.onnx
+
+# Local dataset directories (repository root only)
+/data/
+/datasets/
+/downloads/
+*.zip
+*.tar
+*.tar.gz
+
+# Experiment logs and temporary files
+outputs/logs/
+runs/
+lightning_logs/
+tensorboard/
+
+# Temporary files
+*.tmp
+*.bak
+
+# Local inspection and smoke-test outputs
+outputs/predictions/
+outputs/smoke_test_logs/
